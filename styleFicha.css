@@ -1,0 +1,264 @@
+/* =========================================
+   FICHA DE IMPRESSÃO (A4 PAISAGEM)
+   ========================================= */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Teko:wght@500;600;700&family=Share+Tech+Mono&display=swap');
+
+:root {
+    --black: #000000;
+    --white: #ffffff;
+    --gray-line: #d1d5db;
+    
+    --font-title: 'Orbitron', sans-serif;
+    --font-label: 'Teko', sans-serif;
+    
+    --clip-octagon: polygon(15px 0, calc(100% - 15px) 0, 100% 15px, 100% calc(100% - 15px), calc(100% - 15px) 100%, 15px 100%, 0 calc(100% - 15px), 0 15px);
+    --clip-inner: polygon(12px 0, calc(100% - 12px) 0, 100% 12px, 100% calc(100% - 12px), calc(100% - 12px) 100%, 12px 100%, 0 calc(100% - 12px), 0 12px);
+    --clip-title: polygon(0 0, calc(100% - 12px) 0, 100% 100%, 0 100%);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    background-color: #555;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    font-family: var(--font-label);
+    color: var(--black);
+}
+
+/* =========================================
+   TAMANHO FÍSICO DO PAPEL (A4 RIGOROSO)
+   ========================================= */
+.a4-landscape {
+    background-color: var(--white);
+    width: 297mm;
+    height: 210mm; /* Altura exata travada */
+    padding: 8mm;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    position: relative;
+    overflow: hidden; /* Impede qualquer coisa de estourar a folha */
+    display: flex;
+    flex-direction: column;
+}
+
+/* Borda Externa Tática */
+.border-frame {
+    position: absolute;
+    top: 5mm; left: 5mm; right: 5mm; bottom: 5mm;
+    border: 3px solid var(--black);
+    pointer-events: none;
+    clip-path: polygon(
+        35px 0, 160px 0, 170px 8px, calc(100% - 170px) 8px, calc(100% - 160px) 0, calc(100% - 35px) 0, 100% 35px, 
+        100% calc(100% - 35px), calc(100% - 35px) 100%, 35px 100%, 0 calc(100% - 35px), 0 35px
+    );
+    z-index: 10;
+}
+
+/* =========================================
+   CABEÇALHO
+   ========================================= */
+.header {
+    display: flex;
+    align-items: flex-end;
+    border-bottom: 4px solid var(--black);
+    padding-bottom: 5px;
+    margin-bottom: 10px; /* Reduzido */
+    position: relative;
+    z-index: 2;
+}
+
+.header h1 {
+    font-family: var(--font-title);
+    font-size: 1.8rem; /* Reduzido levemente */
+    font-weight: 900;
+    line-height: 0.9;
+    margin-right: 20px;
+}
+
+.header-blanks {
+    display: flex;
+    flex-grow: 1;
+    gap: 15px;
+}
+
+.blank-field {
+    display: flex;
+    align-items: flex-end;
+    flex-grow: 1;
+}
+
+.blank-field label {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-right: 5px;
+}
+
+.blank-line {
+    border-bottom: 2px solid var(--black);
+    flex-grow: 1;
+    height: 1.1rem;
+}
+
+.blank-field.mini { width: 90px; flex-grow: 0; }
+
+/* =========================================
+   GRID PRINCIPAL (3 COLUNAS FLEXÍVEIS)
+   ========================================= */
+.grid-container {
+    display: grid;
+    grid-template-columns: 34% 31% 33%;
+    gap: 1%;
+    position: relative;
+    z-index: 2;
+    flex-grow: 1; /* Ocupa exatamente o espaço restante da folha */
+}
+
+/* As colunas garantem que as caixas se distribuam perfeitamente na altura */
+.col-1, .col-2, .col-3 {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+/* =========================================
+   COLUNA 1: ATRIBUTOS
+   ========================================= */
+.attr-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 6px;
+    margin-bottom: 8px;
+}
+
+.attr-box {
+    background: var(--black);
+    padding: 2px;
+    clip-path: var(--clip-octagon);
+    height: 75px; /* Reduzido para não empurrar os itens de baixo */
+}
+
+.attr-inner {
+    background: var(--white);
+    height: 100%;
+    clip-path: var(--clip-inner);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+.attr-inner label {
+    font-family: var(--font-title);
+    font-size: 0.6rem;
+    font-weight: bold;
+    margin-top: 4px;
+}
+
+.attr-value-space {
+    width: 60%;
+    height: 30px;
+    border-bottom: 2px solid var(--gray-line);
+    margin-top: 2px;
+}
+
+.attr-mod {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    border-top: 2px solid var(--black);
+    border-left: 2px solid var(--black);
+    padding: 2px 4px;
+    display: flex;
+    align-items: center;
+    background: var(--white);
+    width: 32px;
+    height: 22px;
+}
+.attr-mod span { font-size: 0.6rem; font-weight: 600; margin-top: -8px;}
+
+/* =========================================
+   CAIXAS PADRÃO
+   ========================================= */
+.box {
+    border: 3px solid var(--black);
+    border-radius: 6px;
+    padding: 8px; /* Reduzido para caber melhor */
+    margin-bottom: 8px; /* Reduzido */
+    background-color: var(--white);
+    display: flex;
+    flex-direction: column;
+}
+/* A última caixa de cada coluna não deve ter margem embaixo para não estourar a grid */
+.box:last-child {
+    margin-bottom: 0; 
+}
+
+.box-title {
+    font-family: var(--font-title);
+    font-size: 0.8rem;
+    background: var(--black);
+    color: var(--white);
+    display: inline-block;
+    padding: 2px 12px 2px 6px;
+    margin: -8px 0 8px -8px;
+    clip-path: var(--clip-title);
+}
+
+/* =========================================
+   STATUS E TRILHAS
+   ========================================= */
+.combat-stats { display: grid; grid-template-columns: 80px 1fr; gap: 10px; margin-bottom: 8px; }
+.stat-square { border: 2px solid var(--black); border-radius: 4px; display: flex; flex-direction: column; text-align: center; }
+.stat-square label { background: var(--black); color: var(--white); font-size: 0.7rem; font-weight: bold; }
+.stat-empty { height: 28px; }
+
+.limiares-row { display: flex; gap: 8px; }
+.limiares-row .stat-square { flex: 1; }
+
+.track-label { font-family: var(--font-title); font-size: 0.65rem; font-weight: bold; margin-top: 4px; }
+.track-bubbles { display: flex; justify-content: space-between; margin-top: 2px; }
+.track-bubbles div {
+    width: 18px; height: 18px;
+    border: 2px solid var(--black);
+    border-radius: 50%;
+    display: flex; justify-content: center; align-items: center;
+    font-family: var(--font-title); font-size: 0.65rem;
+}
+
+/* =========================================
+   PERÍCIAS
+   ========================================= */
+.skills-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.skill-attr-header {
+    font-family: var(--font-title); font-size: 0.55rem;
+    background: var(--gray-line); padding: 1px 5px;
+    border-left: 2px solid var(--black); margin-bottom: 2px; margin-top: 4px;
+}
+.skill-item { display: flex; align-items: center; font-size: 0.95rem; margin-bottom: 1px; }
+.skill-box { width: 11px; height: 11px; border: 2px solid var(--black); margin-right: 4px; }
+.skill-name { flex-grow: 1; font-weight: 500; }
+.skill-line { width: 30px; border-bottom: 1px solid var(--black); margin-left: 4px; height: 10px; }
+
+/* =========================================
+   COLUNAS 2 E 3 (Tabelas Livres)
+   ========================================= */
+.write-table-header {
+    display: flex; font-size: 0.9rem; font-weight: bold;
+    border-bottom: 2px solid var(--black); padding-bottom: 2px; margin-bottom: 4px;
+}
+.write-row { display: flex; gap: 5px; margin-bottom: 4px; }
+.write-space { border-bottom: 1px solid var(--black); height: 16px; }
+.write-desc-lines { border-bottom: 1px dashed var(--black); height: 14px; width: 100%; margin-bottom: 6px; }
+
+/* Proporções Exatas */
+.hab-cols .n { width: 80%; } .hab-cols .nv { width: 20%; }
+.inv-cols .i { width: 70%; } .inv-cols .q { width: 15%; } .inv-cols .p { width: 15%; }
+.wpn-cols .a { width: 40%; } .wpn-cols .b { width: 20%; } .wpn-cols .d { width: 20%; } .wpn-cols .al { width: 20%; }
+
+/* Ocultar elementos desnecessários na impressão */
+@media print {
+    @page { size: A4 landscape; margin: 0; }
+    body { background-color: white; padding: 0; margin: 0; display: block; }
+    .a4-landscape { box-shadow: none; margin: 0; }
+}

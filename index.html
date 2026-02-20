@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ordem 66 - Arquivos do Templo</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@300;400;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="srd-layout">
+        
+        <aside class="sidebar">
+            <div class="brand">
+                <h1>ORDEM 66</h1>
+                <span>Datacron Oficial de Regras</span>
+            </div>
+            <nav class="nav-links">
+                <button class="nav-btn active" data-target="fundamentos">1. Fundamentos & Criação</button>
+                <button class="nav-btn" data-target="combate">2. Combate & Iniciativa</button>
+                <button class="nav-btn" data-target="especies">3. Raças da Galáxia</button>
+                <button class="nav-btn" data-target="classes">4. Classes: Ordem Jedi</button>
+                <button class="nav-btn" data-target="mercenarios">5. Classes: Mercenários</button>
+                <button class="nav-btn" data-target="arsenal">6. Arsenal & Gadgets</button>
+                <button class="nav-btn" data-target="trajes">7. Trajes & Armaduras</button>
+            </nav>
+        </aside>
+
+        <main class="content-area">
+            
+            <section id="fundamentos" class="tab-content active">
+                <header class="section-header">
+                    <h2>Fazendo a Ficha</h2>
+                    <p>O primeiro passo para ingressar no universo de Star Wars e definir as capacidades do seu personagem.</p>
+                </header>
+
+                <div class="text-block">
+                    <p>Você começa com modificadores <strong>+2, +1, +1, 0, 0, -1</strong> em atributos a sua escolha, deve escolher uma Raça e uma classe. Tendo cerca de até <strong>6 pontos de "A Força" e até 6 pontos de fadiga</strong> (OU 10 PONTOS DE PREPARO CAÇADOR DE RECOMPENSAS).</p>
+                    
+                    <h3>Atributos e Perícias</h3>
+                    <p>As Habilidades base do personagem são divididas em 6 atributos, sendo eles Instinto, Presença, Conhecimento, Força, Agilidade e Acuidade. Onde se ligam a cerca de 18 pericias.</p>
+                    
+                    <ul class="clean-list">
+                        <li><strong>Instinto:</strong> Intuição, Sobrevivência, Percepção. (O Atributo do Caçador)</li>
+                        <li><strong>Presença:</strong> Coerção, Diplomacia, Enganação. (O Atributo do Lider/Trapaceiro)</li>
+                        <li><strong>Conhecimento:</strong> Tecnologia, Medicina, Submundo. (O Atributo do Especialista)</li>
+                        <li><strong>Força:</strong> Atletismo, Combate Pesado (Bruto), Resistência. (O Atributo do Soldado)</li>
+                        <li><strong>Agilidade:</strong> Pontaria, Pilotagem, Furtividade. (O Atributo do Piloto/Sniper)</li>
+                        <li><strong>Acuidade:</strong> Acrobacia, Finesse (Técnica), Prestidigitação. (O Atributo do Assassino/Espião)</li>
+                    </ul>
+
+                    <p><strong>Pericias:</strong> No nível 1 você tem conhecimento a 4 perícias a sua escolha e com base na historia do seu personagem, adicionando +1 a cada nível. Ao realizar um teste em uma pericia que se é proficiente jogue 1d4 juntamente ao seu teste e adicione o valor rodado.</p>
+                </div>
+
+                <div class="text-block">
+                    <h3>Rolando um teste para o seu destino</h3>
+                    <p>Ao realizar um feito deve-se jogas dados condizentes à ação para decidir o seu destino e o futuro da galáxia, aqui suas escolhas tem consequências sejam mais cedo ou mais tarde.</p>
+                    <p><strong>Testes de perícia:</strong> jogue dois D12, estabelecendo antes qual seus dados de "Força sombria" (medo) E "Força jedi" (Esperança) some os resultados mais o modificador do seu atributo para ação. Assim totalizando o valor do seu teste.</p>
+                    <p>Sucessos com Esperança garantem uma maestria no ato e possíveis consequências boas. Sucessos com Medo garante o objetivo da ação mas de formas comprometedoras ou consequências futuras.</p>
+                </div>
+            </section>
+
+            <section id="combate" class="tab-content">
+                <header class="section-header">
+                    <h2>Combate e Iniciativa</h2>
+                    <p>Ações e reações durante conflitos armados e tensões galácticas.</p>
+                </header>
+
+                <div class="text-block">
+                    <p>Antes de iniciar-se um combate os personagens na cena devem fazer um teste de PRONTIDÃO, um teste efetuado para saber quem está mais preparado e apto a agir primeiro. O teste pode ocorrer com diferentes pericias a depender do local e cena. Porem caso não haja o comando de Prontidão por meio de uma pericia especificada pelo MESTRE. O teste tem como base a rolagem com modificadores de Dois atributos base Instinto ou Agilidade.</p>
+                    <p>Os três primeiros na contagem de Iniciativas podem fazer uma ação antes do combate ou cena se iniciar.</p>
+                    
+                    <h3>As ações em combate são:</h3>
+                    <ul class="clean-list">
+                        <li><strong>Atacar</strong> (AÇÃO)</li>
+                        <li><strong>Usar Habilidade de classe</strong> (Ação bônus)</li>
+                        <li><strong>Ações rápidas e narrativas</strong> (AÇÃO BÔNUS)</li>
+                        <li><strong>Usar equipamentos e itens de apoio</strong> (Ação bônus)</li>
+                        <li><strong>Esquivar</strong> (Ação bônus): aumenta em +1 em evasão</li>
+                        <li><strong>Aparar</strong> (Ação): Retira 1d6 da rolagem de ataque ou Habilidade a você.</li>
+                    </ul>
+                </div>
+
+                <div class="text-block" style="border-left-color: var(--sith-red);">
+                    <h3 style="color: var(--sith-red);">Resoluções de Ataque e Dano</h3>
+                    <p><strong>Teste de ataque:</strong> Role dois D12 (dados de ataque) e adicione mais seus bônus pré estabelecidos ao valor rolado assim totalizando o valor do seu teste de ataque. Caso o valor do teste seja igual ou superior ao valor de evasão ou resistência do alvo o ataque é efetivo e caso necessário você faz sua rolagem de dano.</p>
+                    <p><strong>Dando o dano:</strong> Em uma rolagens de dano, você deve rolar dados de dano do ataque, habilidade ou oque causou a lesão ao seu alvo, assim calculando juntamente ao modificadores e bônus da ação, chegando ao cálculo final do dano. O valor do dano deve ser enquadrado no valor de limiares do adversário assim calculando o nível de lesividade sofrida sendo:</p>
+                    <p style="text-align: center; font-family: var(--font-tech); font-size: 1.1rem; color: var(--jedi-blue); padding: 10px; background: rgba(0,0,0,0.5);">1PV (Dano leve) < limiar menor < -2PV (Dano médio) < Limiar maior < -3PV (Dano severo)</p>
+                </div>
+            </section>
+
+            <section id="especies" class="tab-content">
+                <header class="section-header">
+                    <h2>Raças da Galáxia</h2>
+                    <p>No universo de Star Wars, a galáxia é habitada por milhares de formas de vida diferentes, espalhadas por incontáveis sistemas estelares. Desde humanoides ágeis dos mundos centrais até seres mecânicos construídos na Orla Exterior, a sua Raça (ou Espécie) é o primeiro passo para definir quem o seu personagem é, de onde ele veio e como ele interage com o universo ao seu redor.</p>
+                    <p>O que isso significa no jogo? A escolha da sua raça vai muito além da aparência visual ou da história de fundo do seu personagem. Ela dita a sua fisiologia, os seus instintos naturais e como o seu corpo reage ao estresse do combate e da exploração. Por terem evoluído em ambientes planetários extremos ou possuírem construções genéticas (e mecânicas) completamente distintas, cada raça possui um tipo de habilidade própria e exclusiva:</p>
+                </header>
+
+                <div class="grid-cards">
+                    <div class="card">
+                        <h3>Humanos</h3>
+                        <p>A espécie mais numerosa e diversificada da galáxia. Embora não tenham garras naturais, pele blindada ou conexões místicas inatas como outras raças, os humanos compensam com uma ambição inigualável e a capacidade de aprender qualquer ofício. Eles preenchem todos os papéis, de Lordes Sith a contrabandistas humildes.</p>
+                        <hr style="border: 0; border-top: 1px solid rgba(255,255,255,0.1); margin: 10px 0;">
+                        <p><strong>Passiva: Versatilidade Nata</strong> - Diferente das outras raças que possuem bônus fixos, o Humano pode escolher onde quer se destacar. Efeito: Na criação do personagem, o jogador escolhe um Atributo (Força, Agilidade, Inteligência ou Vigor) para receber +1 permanente. Além disso, o Humano começa com uma Perícia Extra de sua escolha (ex: Pilotagem, Computação, Persuasão) que não precisa ser da sua classe.</p>
+                        <p><strong>Ativa: Determinação (Espírito Indomável)</strong> - Humanos são conhecidos por teimosia e por não desistirem mesmo quando as chances são baixas (como Han Solo dizendo "Nunca me diga as chances"). Efeito: Uma vez por sessão de jogo (ou por "descanso longo"), se o Humano falhar em um teste de ataque, resistência ou perícia, ele pode invocar sua Determinação para rolar o dado novamente. O jogador deve aceitar o segundo resultado.</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Androides (Droides Humanoides)</h3>
+                        <p>Seres mecânicos, desde droides de protocolo modificados até unidades de batalha antigas. Não possuem conexão com a Força, mas são imunes a fraquezas biológicas.</p>
+                        <hr style="border: 0; border-top: 1px solid rgba(255,255,255,0.1); margin: 10px 0;">
+                        <p><strong>Passiva: Blindagem Lógica</strong> - Imunidade: Androides são imunes a Veneno, Doenças e efeitos mentais da Força (como Truque Mental ou Medo). Eles não respiram, podendo sobreviver no vácuo. Desvantagem: Não podem ser curados por poderes da Força (como Cura Transe), apenas por kits de reparo ou mecânica.</p>
+                        <p><strong>Ativa: Protocolo de Sobrecarga</strong> - Uma vez por dia, o Androide pode sobrecarregar seus sistemas para realizar uma ação física com eficácia máxima. Ele ganha +3 em um teste de Força ou Agilidade, mas sofre 1 ponto de dano interno devido ao superaquecimento dos circuitos.</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Tridactyls (Espécie do Yoda)</h3>
+                        <p>Uma raça misteriosa, pequena, de vida longa e naturalmente sintonizada com a Força. São frágeis fisicamente, mas compensam com agilidade e poder místico.</p>
+                        <hr style="border: 0; border-top: 1px solid rgba(255,255,255,0.1); margin: 10px 0;">
+                        <p><strong>Passiva: Pequeno e Elusivo</strong> - Devido ao tamanho minúsculo, ganham +1 permanente em Evasão contra ataques à distância. No entanto, sua capacidade de carga é metade da de um humano e sofrem desvantagem em testes de Força bruta para empurrar/levantar objetos pesados (sem usar a Força).</p>
+                        <p><strong>Ativa: Sabedoria Ancestral</strong> - Eles podem gastar uma ação para meditar brevemente no meio do caos. Isso recupera um uso de uma habilidade de classe (Jedi/Sith) ou permite rolar novamente um teste de Uso da Força jedi que tenha falhado.</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Zabraks (Dathomiriano/Iridoniano)</h3>
+                        <p>Guerreiros natos com chifres vestigiais e tatuagens faciais. Conhecidos por sua força de vontade e resistência física extrema (como Darth Maul).</p>
+                        <hr style="border: 0; border-top: 1px solid rgba(255,255,255,0.1); margin: 10px 0;">
+                        <p><strong>Passiva: Segundo Coração</strong> - Zabraks possuem dois corações. Eles ganham +1 PV permanentes no nível 1. Além disso, quando seus PVs chegam a 0, eles não caem inconscientes imediatamente; eles podem agir por mais 1 turno antes de desmaiar (mas morrem se sofrerem dano massivo nesse estado).</p>
+                        <p><strong>Ativa: Tolerância à Dor</strong> - Quando o Zabrak está com metade da vida ou menos, ele pode ativar essa habilidade. Por 2 rodadas, ele ganha resistência a dano físico (reduz todo dano físico recebido em 1 limiar) e seus ataques corpo a corpo causam +1 de dano devido à fúria focada. 1xVez ao dia.</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Gungans</h3>
+                        <p>Nativos de Naboo, anfibios e, muitas vezes, subestimados. Podem ser guerreiros ágeis ou ter uma "sorte" inexplicável.</p>
+                        <hr style="border: 0; border-top: 1px solid rgba(255,255,255,0.1); margin: 10px 0;">
+                        <p><strong>Passiva: Anfibio e Saltador</strong> - Podem respirar embaixo d'água indefinidamente e não sofrem penalidade de movimento em terrenos aquáticos ou pantanosos. Suas pernas fortes permitem saltar o dobro da distância normal.</p>
+                        <p><strong>Ativa: Sorte dos Desajeitados (ou "Booma!")</strong> - Mecânica de "Erro Crítico que dá certo": Uma vez por sessão de jogo, se o Gungan falhar em um teste de ataque ou acrobacia, ele pode transformar essa falha em um acerto "acidental".</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Wookiees</h3>
+                        <p>Gigantes peludos e imponentes nativos do planeta florestal Kashyyyk. Embora possuam uma aparência brutal e uma força colossal capaz de despedaçar droides com as próprias mãos, costumam ser incrivelmente honrados, leais aos seus aliados e possuem uma grande afinidade com mecânica pesada.</p>
+                        <hr style="border: 0; border-top: 1px solid rgba(255,255,255,0.1); margin: 10px 0;">
+                        <p><strong>Passiva: Fisiologia de Kashyyyk</strong> - Efeito: Wookiees possuem uma força física avassaladora. Eles recebem +1 permanente no atributo Força. Além disso, eles recebem Vantagem em testes de Atletismo (Força) para quebrar objetos, agarrar inimigos ou carregar cargas pesadas. Desvantagem: Devido à sua anatomia, só podem falar idiomas nativos como o Shyriiwook (embora compreendam perfeitamente o Básico Galáctico). Armaduras e roupas padrão para humanos não servem neles, precisando ser forjadas sob medida pelo dobro do preço.</p>
+                        <p><strong>Ativa: Fúria Despedaçadora</strong> - Efeito: Famosos por arrancar braços quando perdem a paciência ou quando seus aliados correm perigo. Uma vez por dia, o Wookiee pode canalizar sua agressividade em um único ataque corpo a corpo. Se o ataque acertar, ele causa dano máximo automático (2D4xForça) (sem precisar rolar os dados de dano) e o alvo atingido deve passar em um teste de Resistência (Força) ou será imediatamente derrubado ou desarmado pela violência do impacto.</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Togrutas</h3>
+                        <p>Nativos do planeta Shili, são humanoides facilmente reconhecidos por suas peles coloridas e pelos montrais (chifres cranianos) e lekku (caudas cefálicas) em suas cabeças. São conhecidos por seu forte senso de comunidade, agilidade e habilidades naturais de caça.</p>
+                        <hr style="border: 0; border-top: 1px solid rgba(255,255,255,0.1); margin: 10px 0;">
+                        <p><strong>Passiva: Sentido de Montral</strong> - Efeito: Os montrais dos Togrutas captam ondas ultrassônicas e mudanças na pressão do ar, concedendo-lhes uma forma natural de ecolocalização espacial em um raio próximo. Eles ignoram neblina ou contra inimigos invisíveis a até 3 metros, e recebem um bônus de +5 em testes de Prontidão (Instinto) para evitar emboscadas.</p>
+                        <p><strong>Ativa: Tática de Matilha</strong> - Efeito: Togrutas evoluíram caçando grandes predadores em grupos cooperativos. Uma vez por combate, quando o Togruta ataca um inimigo que já está engajado em combate corpo a corpo com pelo menos um aliado, ele pode invocar essa habilidade para realizar seu ataque com Vantagem e adicionar +2 de dano caso acerte.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="classes" class="tab-content">
+                <header class="section-header">
+                    <h2>A Ordem Jedi</h2>
+                </header>
+
+                <div class="text-block">
+                    <div class="class-stats">
+                        <span><strong>Status Iniciais:</strong> Evasão: 10 (+1/nível) | PV: 5 (+1/nível)</span>
+                        <span><strong>Limiar de Dano:</strong> 8/16 + nível de personagem</span>
+                        <span><strong>Atributos:</strong> Utilizam de Presença e Instinto</span>
+                        <span><strong>Itens Iniciais:</strong> Sabre de luz azul (1d10), Traje classe I (à escolha), Item classe I (à escolha), Créditos: 10</span>
+                    </div>
+
+                    <h3>Progressão Base</h3>
+                    <ul class="clean-list">
+                        <li><strong>Nivel 1 Padawan:</strong> <em>Deflexão de Blaster:</em> Habilidade de reação para reduzir o dano de projéteis de energia (1d10). Se o teste de defesa for muito alto (+5 do teste para certa-lo), o tiro é devolvido ao atirador. 3x Por descanso curto. Combate: Ainda não sabem manejar seu sabre com maestria. Teste de Luta com o sabre rolam (Instinto) e tem uma penalização de -2.</li>
+                        <li><strong>Nivel 2 JEDI:</strong> Não há nenhum tipo de penalização em testes de luta com o sabre. <em>Jogar o sabre:</em> Você ganha a habilidade de arremessar seu sabre em um alvo ou mais alvos em uma área com um teste de (Pontaria) e controla-lo no ar até sua mão novamente com um teste de ligação com a Força (Instinto). <em>Forçar o Sabre:</em> Ao acertar um golpe em um alvo o jedi pode gastar dois pontos de "Força jedi" para forçar o seu sabre contra o Inimigo, fazendo tomar o dano base da arma. Caso o inimigo também tenha um sabre de luz o Atacante e o defensor devem jogar 1D20 cada, Caso o lado atacante obtenha o valor mais alto, poderá dar o dano base do sabre, caso perca, o jogador defensor pode jogar uma rolagem de contra-ataque.</li>
+                    </ul>
+
+                    <h3>Subclasses (Caminhos de Treinamento - Nível 2)</h3>
+                    <p>Ao chegarem ao Nível 2 (Jedi), escolhem um caminho a seguir de acordo ao seu treinamento:</p>
+
+                    <div class="grid-cards">
+                        <div class="card">
+                            <h4>General de Guerra (Posturas: Básico/Ofensiva)</h4>
+                            <p>Jedis sempre devem garantir a paz, mas há aqueles que acreditam que a paz vem por meio da guerra, Espadachins são jedis que voltam grande parte do seu treinamento e aperfeiçoamento a técnicas de luta e batalha, assim tornando-se os melhores nisso.</p>
+                            <ul>
+                                <li><strong>Habilidade passiva (Ataque massivo):</strong> Rolagens de ataque e dano do jedi ganham um bônus fixo de +1.</li>
+                                <li><strong>Habilidade 1 (Postura de batalha):</strong> Você gasta 1 ponto de esperança e se coloca em postura de batalha a sua escolha (Tabela de posturas jedi) assim garantindo uma vantagem e desvantagem a si mesmo durante 1xCena.</li>
+                                <li><strong>Habilidade 2 (Duelo):</strong> Você pode adquirir um ponto de extresse e forçar um inimigo a entrar em um duelo com você, onde ambos só poderão se atacar até um dos dois morrerem, caso ataquem outros alvos jogarão com desvantagem. Durante o duelo O jedi terá dados e energia jedi para gastar (Dados D4, equivalente ao nível). Onde pode gastar os dados de Energia Jedi (1 de estresse por dado), podendo utilizar para: Aumentar o dano realizado, Diminuir o dano recebido, Ganhar limiar de dano temporário.</li>
+                            </ul>
+                        </div>
+
+                        <div class="card">
+                            <h4>Membro do Conselho (Posturas: Básico/Contra-ataque)</h4>
+                            <p>Jedis unidos a força são aqueles que alcançaram uma paz e ligação com seu eu interior maior que a maioria, assim conseguindo manifestar e controlar seus poderes com maior maestria.</p>
+                            <ul>
+                                <li><strong>Habilidade Passiva (ESPERANÇOSO):</strong> Habilidades de "Força jedi" gastam 1 de esperança a menos. (2 de esperança).</li>
+                                <li><strong>Habilidade 1 (Sinta a força):</strong> Pode gastar 2 pontos de esperança para atingir alvos com um grande impacto telecinetico em formato de cone a fim de desestabiliza-lo e machuca-lo, pode escolher entre causar (3d6) e uma vunerabilidade (Ele pode receber dois pontos de estresse para evitar) ou pode criar um campo de força no formato de um cone que subtrai o dano até 3d6.</li>
+                                <li><strong>Habilidade 2 (CURA NATURAL):</strong> Pode gastar uma ação para curar a si mesmo ou a um aliado tocado, fechando feridas superficiais ganhando 2 pontos de estresse (1PV ou 1PF).</li>
+                            </ul>
+                        </div>
+
+                        <div class="card">
+                            <h4>O Professor (Posturas: Básico/Defensivo)</h4>
+                            <p>Professores jedi, são aqueles encarregados de encontrarem potenciais acólitos e levarem em segurança até o templo dos Padawans em Coruscant, onde devem passar os ensinamentos e ritos mais importantes a diante para as futuras gerações jedi.</p>
+                            <ul>
+                                <li><strong>Habilidade passiva (Duro na queda):</strong> Adicione mais +1PV e +2 em sua evasão.</li>
+                                <li><strong>Habilidade 1 (O defensor):</strong> Quando um aliado ou criatura inocente leva um ataque dentro do seu campo de visão, você pode gastar 1 ponto de esperança para marcar o agressor e proteger o alvo, assim ganhando +1d6 em sua rolagem de ataque ou +2 em dano.</li>
+                                <li><strong>Habilidade 2 (Passando a diante):</strong> Você pode utilizar sua habilidade de telepatia de forma mais refinada em pupilos ou protegidos. Pode gastar 1 ponto de esperança por alvo para dar um comando ou ceder e partilhar parte de sua força há outra pessoa, assim utilizando dos pontos de esperança dela para emanar a habilidades de força por ela.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-block">
+                    <h3>Habilidades de "Força Jedi" (A FORÇA)</h3>
+                    <p>Como jedi, você aprendeu a utilizar e usufruir da sua ligação com a força em manifestações físicas (Instinto) ou Psiquicas (Presença). Conseguindo manipular objetos e coisas com telecinesia e influencias pessoas com seu poder. GASTANDO 3 PONTOS DE ESPERANÇA. REALIZA UM TESTE DE HABILIDADE DE CD DO OBJETO, ITEM OU PESSOA PARA UTILIZAR SEUS PODERES DA FORÇA.</p>
+                    
+                    <h4>PADAWAN NIVEL 1</h4>
+                    <ul class="clean-list">
+                        <li><strong>Telecinese (Manifestações Fisicas):</strong> Empurrar, Puxar ou levitar objetos que não obtem uma interferência de terceiro com a mente. Teste de CD 12 até 10kg e +1 é adicionado a CD a cada 5 kg a mais. (+30kg base e +1 na CD a cada 15kg adcionado para cada nível de maestria). Manipular, entortar ou destruir objetos: Teste de CD 12 Até 15kg e +2 é adicionado a CD a cada 5kg a mais, o destruir deve-se aplicar o dano de 2D8 (+1 D8 para cada nível de maestria). Jogar ou aparar objetos deve se aplicar a regra de peso de (Empurrar, puxar ou levitar) para aparar deve passar no teste da força interposta ao você e para joga-lo deve alcançar a CD do Alvo.</li>
+                        <li><strong>Telepatia (Manifestações Psiquicas):</strong> Comunicação, persuasão e manipulação de seres de pequeno porte. (PEQUENOS ANIMAIS E CRIANÇAS).</li>
+                    </ul>
+
+                    <h4>Jedi NIVEL 2</h4>
+                    <ul class="clean-list">
+                        <li><strong>Telepatia (manifestações psíquicas):</strong> Persuasão, manipulação e comunicação de seres de porte médio (Animais médios e Adultos) CD de evasão do alvo.</li>
+                        <li><strong>Acrobacia (Manifestações físicas):</strong> Utiliza da sua habilidade com a força para realizar uma acrobacia, grande salto, levitação rápida e etc a sua escolha sem rolagens.</li>
+                    </ul>
+                </div>
+
+                <div class="text-block">
+                    <h3>Posturas de Combate com Sabre</h3>
+                    <p><strong>Shii-Cho (Básico):</strong> A forma mais antiga e básica. Focada em movimentos amplos, ideal para desarmar e lutar contra grupos, mas previsível em duelos.</p>
+                    <p><strong>Makashi (Duelo):</strong> Elegante e precisa, desenhada especificamente para o combate sabre contra sabre. Usa economia de movimento.</p>
+                    <p><strong>Soresu (Defensivo):</strong> A defesa absoluta. O usuário cria uma barreira impenetrável, esperando o oponente se cansar ou cometer um erro.</p>
+                    <p><strong>Ataro (Ofensivo):</strong> Agressiva, rápida e altamente acrobática. Usa a Força para impulsionar saltos e mortais (como o Yoda lutar).</p>
+                    <p><strong>Shien (Contra ataque):</strong> Brutal e dominadora. Foca em bloqueios fortes seguidos de contra-ataques devastadores. Favorece a força física pura.</p>
+                    <p><strong>Juyo (Fúria controlada):</strong> Caótica, errática e beirando o Lado Sombrio. Requer que o usuário canalize suas emoções ou a escuridão do inimigo em força de combate.</p>
+                    <p><strong>Nima (Equilíbrio):</strong> O equilíbrio perfeito. Não tem o poder bruto do Djem So nem a velocidade do Ataru, mas permite fluir os poderes da Força perfeitamente no meio do combate com sabre.</p>
+                    <p><strong>Jar Kai (Duas lâminas):</strong> O uso de dois sabres de luz simultâneos. Focado em sobrecarregar a defesa do oponente com uma chuva de golpes constantes e usar a segunda lâmina para aparar ataques por ângulos inesperados.</p>
+                    <p><strong>Asajj Ventress (Sabre duplo):</strong> O uso do sabre de luz de lâmina dupla. Uma arma intimidante e exótica que cria um escudo visual de luz e foca em manter múltiplos inimigos à distância através de giros constantes.</p>
+
+                    <table class="styled-table">
+                        <thead>
+                            <tr><th>Nome Postura</th><th>Vantagem</th><th>Desvantagem</th><th>Atributo de ataque</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Shii-Cho (Básico)</td><td>-/-</td><td>-/-</td><td>Instinto</td></tr>
+                            <tr><td>Makashi (Duelo)</td><td>+1 ataque +1 dano</td><td>-2 evasão para ataques a longa distancia</td><td>Agilidade</td></tr>
+                            <tr><td>Soresu (Defesivo)</td><td>+2 Evasão</td><td>-2 Dano</td><td>Conhecimento</td></tr>
+                            <tr><td>Ataro (Ofensivo)</td><td>+1d6 nas rolagens de ataque</td><td>1 ponto de cansaço a cada 2 rounds</td><td>Acuidade</td></tr>
+                            <tr><td>Shien (Contra ataque)</td><td>Ataca com uma reação ao ser atacado e o inimigo errar</td><td>Move-se metade do movimento</td><td>Presença</td></tr>
+                            <tr><td>Juyo (Furia controlada)</td><td>Dobro de dados de dano</td><td>4 de evasão</td><td>Força</td></tr>
+                            <tr><td>Nima (Equilibrio)</td><td>Equilibrio (Ataca ou Apara com uma ação bonus)</td><td>Vuneravel a postura ofensivas e defensivas</td><td>-</td></tr>
+                            <tr><td>Jar Kai (Duas laminas)</td><td>Segunda ação +1 Evasão</td><td>Não obtem bônus para somar</td><td>Instinto</td></tr>
+                            <tr><td>Asajj Ventress (Sabre duplo)</td><td>Ataque em área (Raio de 3m) + Dano duplo</td><td>-1 evasão -1 ataque</td><td>Instinto</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section id="mercenarios" class="tab-content">
+                <header class="section-header">
+                    <h2 style="color: #f59e0b;">Mercenários & Submundo</h2>
+                </header>
+
+                <div class="text-block">
+                    <div class="class-stats" style="background: rgba(245, 158, 11, 0.1);">
+                        <span><strong>Status Base:</strong> Evasão: 10 (+1/nível) | PV: 4 (+1/nível)</span>
+                        <span><strong>Limiar de Dano:</strong> 8/16 + Nivel de personagem</span>
+                        <span><strong>Itens Iniciais:</strong> Arma principal, Gadgets da subclasse (2), (Traje ou Armadura classe I a sua escolha), Creditos: 15</span>
+                    </div>
+
+                    <div class="grid-cards">
+                        <div class="card">
+                            <h3 style="color:#f59e0b;">Pistoleiro (Herói Solitário)</h3>
+                            <p>Pistoleiros são heróis solitários que buscam pregar o bem em meio a tempos difíceis, mesmo que nascidos em planetas e grupos pobres ainda lutam por uma galáxia justa. Pistoleiros tem uma pequena ligação com a força onde canalizam esta fraca ligação para realizar seus feitos. Ligados a Acrobacias (Acuidade) e agilidade (Agilidade).</p>
+                            <ul>
+                                <li><strong>Nivel 1 (Aprendiz) - Passiva (Rolamento):</strong> Pistoleiros devido a sua alta agilidade obtem a habilidade de rolar rapidamente para longe de seus conflitos (+2 em evasão) e podem atirar rapidamente com uma pistola (2 ações).</li>
+                                <li><strong>Habilidade 1 (Tiro certeiro):</strong> O Pistoleiro ao atacar primeiro, canaliza sua concentração por um breve segundo. Ele sacrifica seu movimento neste turno e gasta dois pontos de esperança para fazer um disparo. Se acertar, o dano é crítico (causa dano máximo da arma), representando um tiro em um ponto vital ou numa falha da armadura. Este tiro pode ultrapassar o limiar de 3hp indo até 4hp por tiro.</li>
+                                <li><strong>Habilidade 2 (Essa foi por pouco):</strong> A pequena Ligação com a Força. O Pistoleiro sente quando será alvejado antes mesmo do gatilho ser apertado. Gasta 2 pontos de esperança. Efeito: Uma vez por combate, ele pode forçar um inimigo a refazer um ataque que o acertaria, caso o alvo erre na segunda rolagem ganha 2 ponto de estresse.</li>
+                                <li><strong>Nivel 2 (Pistoleiro) - Habilidade 3 (Sem barreiras):</strong> O Pistoleiro dispara em uma superfície (parede, teto ou chão ou até uma armadura resistente) e o tiro atinge um inimigo que esteja atrás de cobertura total. Adquire dois pontos de estresse. Efeito: Ignora qualquer cobertura do inimigo. O tiro causa dano normal e surpreende o alvo, deixando-o "Abalado" (Vuneravel).</li>
+                                <li><strong>Habilidade 4 (Olho de águia):</strong> O Pistoleiro entra em um estado de fluxo total. Ele pode descarregar sua pistola em uma fração de segundos. Gastando 3 pontos de esperança. Efeito: Ele pode realizar um ataque contra cada inimigo que estiver dentro do seu alcance visual e de tiro. Ele faz um teste de ataque separado para cada alvo. Após usar essa habilidade, a arma precisa ser recarregada/resfriada no próximo turno. (Ficando um turno sem poder atirar).</li>
+                            </ul>
+                        </div>
+
+                        <div class="card">
+                            <h3 style="color:#f59e0b;">Caçador de Recompensas</h3>
+                            <p>Caçadores de recompensas não escolhem lados, apenas quem os pagam mais. Desde droides renegados até ex combatentes que quebraram seus votos e trabalham apenas para sí. Estes utilizam de suas habilidades e pericias para realizarem seus feitos. Utilizam da sua força física (Força) e experiencia em combate (Conhecimento).</p>
+                            <p>Caçadores não contam com esperança ou qualquer interferência externa, Caçadores de recompensa utilizam de Pontos de preparo. Onde iniciam-se com <strong>8 pontos de preparo no nível 1 e +2 pontos por nível</strong>. Onde podem gastar para utilizar de suas habilidades. É possível ganhar pontos de preparo em descansos (1d6).</p>
+                            <ul>
+                                <li><strong>Nivel 1 (Amador) - Passiva:</strong> Ganham (+2 em PV) e durante um combate um Caçador escolhe um inimigo como seu "Alvo Prioritário". Todos os ataques do Caçador contra esse alvo específico causam +2 de dano. Além disso, o Caçador tem vantagem em testes de rastreamento para encontrar esse alvo se ele fugir.</li>
+                                <li><strong>Habilidade 1 (Disparo de corda):</strong> (1 ponto de preparo) Um dispositivo acoplado ao pulso ou à arma dispara uma fibra resistente. Efeito: O alvo deve passar em um teste de Agilidade ou ficará Imobilizado. Um alvo imobilizado não pode se mover e tem sua Evasão reduzida no valor de 1d4+1 até conseguir se soltar (gastando uma ação e passando num teste de Força).</li>
+                                <li><strong>Habilidade (Lança chamas):</strong> (2 pontos de preparo) Para lidar com Jedi ou inimigos com alta evasão, nada melhor que fogo, que não pode ser aparado com sabres de luz facilmente. Efeito: Atinge uma área de cone à frente do Caçador. O dano é inevitável (dano em área) de 2d6, mas os alvos podem adquirir 2 pontos de estresse para tomar metade do dano. Inimigos atingidos podem entrar em pânico (Vuneravel).</li>
+                                <li><strong>Nivel 2 (Caçador Profissional) - Habilidade (Jetpack):</strong> (2 pontos de preparo) Mobilidade vertical para ganhar vantagem no terreno. Efeito: O Caçador pode voar por curtas distâncias. Enquanto estiver voando, ele ganha +2 ao invés de +1 em Evasão contra ataques corpo a corpo (pois está fora de alcance) e ignora terrenos difíceis. O combustível dura 3 turnos antes de precisar recarregar (pousar).</li>
+                                <li><strong>Habilidade (Brinquedo especial):</strong> (3 pontos de preparo) O último recurso. Uma granada, Equipamento ou até animal de alto poder destrutivo. Efeito: Causa dano massivo em uma grande área circular. O diferencial é que o Caçador pode programar o tempo de detonação (instantâneo ou no final da rodada). Estruturas e coberturas na área são destruídas. Excelente para limpar salas cheias de stormtroopers ou droides. Dano de 4d6.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="arsenal" class="tab-content">
+                <header class="section-header">
+                    <h2>Arsenal & Gadgets</h2>
+                    <p>Equipamentos vitais e armamentistas homologados para combate.</p>
+                </header>
+
+                <div class="text-block">
+                    <h3>Armas de Fogo (Atributo Principal: Agilidade / Pontaria)</h3>
+                    <ul class="gear-list">
+                        <li><strong>Pistola Blaster Leve (Ex: DL-44 do Han Solo):</strong> Dano: 1D6 de Energia. Alcance: Curto/Médio (até 20 metros). Efeito: Saque Rápido. O personagem pode sacar essa arma como uma Ação Livre. Ideal para Pistoleiros.</li>
+                        <li><strong>Rifle Blaster Padrão (Ex: E-11 Imperial ou A280 Rebelde):</strong> Dano: 1D10 de Energia. Alcance: Médio/Longo (até 60 metros). Efeito: Rajada. O usuário pode gastar 1 Ponto de Cansaço para atirar em modo automático, atingindo até dois alvos próximos um do outro com a mesma rolagem de ataque, mas rolando o dano separadamente.</li>
+                        <li><strong>Revolver Tecnologico:</strong> Dano: 2D4 de Energia. Alcance: Curto/Medio (até 20 metros). Efeito:. Não gasta ação para mirar. ignora penalidades de cobertura parcial.</li>
+                        <li><strong>Canhão Blaster Rotativo Pesado (Ex: Z-6):</strong> Dano: 2D10 de Energia. Alcance: Médio.</li>
+                        <li><strong>Besta Wookiee (Bowcaster):</strong> Dano: 1D12 de Físico (Projétil Metálico revestido de Energia). Alcance: Médio. Efeito: O impacto é brutal. Se rolar o dano máximo no dado (12), o alvo é arremessado 2 metros para trás e cai no chão.</li>
+                    </ul>
+
+                    <h3>Armas Corpo a Corpo</h3>
+                    <ul class="gear-list">
+                        <li><strong>Vibro-Faca / Vibro-Adaga:</strong> Dano: 1D6 de Físico. Atributo: Acuidade (Finesse). Efeito: Ocultável. Concede Vantagem em testes de Ladinagem para esconder a arma no corpo. Causa Dano Crítico se atacar um alvo furtivamente.</li>
+                        <li><strong>Vibro-Machado / Espada Pesada:</strong> Dano: 1D10 de Físico. Atributo: Força (Combate Pesado). Efeito: Perfurar Blindagem. Armas com geradores de vibração ignoram 2 pontos de Redução de Dano/Armadura do inimigo.</li>
+                        <li><strong>Bastão de Choque:</strong> Dano: 1D8 de Físico. Atributo: Força ou Acuidade. Efeito: Atordoar. Ao invés de causar dano letal, o usuário pode forçar o inimigo a um teste de Resistência (Vigor). Se o inimigo falhar, ele perde sua próxima Ação. O Eletrostaff (usado pelos Magnaguardas) é resistente a Sabres de Luz.</li>
+                    </ul>
+
+                    <h3>Sabres de Luz</h3>
+                    <ul class="gear-list">
+                        <li><strong>Sabre de Luz Padrão:</strong> Dano: 1D10 de Energia. Atributo: dependende da Postura do usuário.</li>
+                        <li><strong>Shoto (Sabre de Luz Curto):</strong> Dano: 1D6 de Energia. Atributo: Depende da postura do usuário. Efeito: Perfeito para a mão secundária (Estilo Jar'Kai). Concede +1 na Evasão passiva contra ataques corpo a corpo quando usado para aparar.</li>
+                        <li><strong>Sabre de Lâmina Dupla (Bastão de Sabre):</strong> Dano: 1D10 de Energia. Atributo: Acuidade (Acrobacia) ou Força (Combate Pesado). Efeito: Possui a mecânica de "Ataque Giratório" definida anteriormente na aba de estilos, atingindo múltiplos inimigos adjacentes.</li>
+                    </ul>
+                </div>
+
+                <div class="text-block">
+                    <h3>Gadgets e Utilidades</h3>
+                    <h4>Classe I</h4>
+                    <ul class="gear-list">
+                        <li><strong>Granada de Íon (Emp) (Peso: Leve | Uso: Consumível):</strong> Efeito: Explode em um pulso eletromagnético. Causa 2D8 de dano focado apenas em escudos de energia, Droides e veículos (orgânicos não sofrem dano, apenas um leve choque). Teste de CD 12 (Agilidade) para inimigos na área de 3m sofrerem apenas metade do dano.</li>
+                        <li><strong>Detonador Térmico (Peso: Leve | Uso: Consumível):</strong> Efeito: O explosivo militar padrão. Causa 3D8 de dano físico/fogo em um raio de 3m. Teste de CD 12 (Agilidade) para reduzir o dano pela metade. Aviso: Faz muito barulho e destrói coberturas.</li>
+                        <li><strong>Rede de Choque de Pulso (Peso: Médio | Uso: Requer Recarga):</strong> Efeito: Disparada a partir do pulso ou de um lançador modificado ou bolinhas de metal que se espandem. O alvo deve passar em um teste de CD 12 (Agilidade ou Força) ou ficará Imobilizado e sofrerá 1D4 de dano elétrico por turno até conseguir se soltar. Excelente para capturar recompensas vivas.</li>
+                        <li><strong>Arpéu Magnético / Cabo de Ascensão (Peso: Leve | Uso: Ilimitado):</strong> Efeito: Dispara um gancho com cabo ultrarresistente que gruda em superfícies metálicas ou se enrola em vigas. Garante +4 em testes de Acrobacia ou Atletismo para escalar, balançar por abismos ou amortecer quedas de grandes alturas.</li>
+                        <li><strong>Kit de Fatiador (Slicer Kit) (Peso: Médio | Uso: Ilimitado):</strong> Efeito: Um conjunto de cabos, decodificadores e um datapad de alta potência. Concede +1d6 de bônus em todos os testes de Tecnologia (Conhecimento) para hackear portas trancadas, terminais de segurança imperial ou desativar alarmes.</li>
+                        <li><strong>Jetpack Tático (Peso: Pesado | Uso: Consome Combustível):</strong> Efeito: Permite voo controlado por até 3 rodadas ao gastar pontos de preparo ou cansaço para utilizar antes de precisar esfriar/recarregar. O usuário ignora terrenos difíceis e ataques corpo a corpo que não tenham alcance vertical ganhando +1 Evasão. Risco: Se o usuário receber um Acerto Crítico nas costas, o Jetpack pode explodir ou falhar miseravelmente fazendo-o cair.</li>
+                        <li><strong>Kit Médico de Campo (Medpac) (Uso:1 Cargas):</strong> Efeito: Permite a um personagem usar a perícia Medicina (Conhecimento) no meio do combate. Uma ação cura 1d4+ Modificador de Conhecimento em Pontos de Vida de um aliado tocado.</li>
+                    </ul>
+
+                    <h4>Classe II</h4>
+                    <ul class="gear-list">
+                        <li><strong>Stimpack (Estimulante Médico) (Peso: Irrisório | Uso: Consumível):</strong> Efeito: Uma injeção rápida de bacta concentrado e adrenalina. Usar consome uma Ação Bônus e cura imediatamente 1D6+1 Pontos de Vida, além de remover 1 ponto de Cansaço. O uso contínuo sem um "descanso longo" pode causar dependência ou perder o efeito curativo.</li>
+                        <li><strong>Macrobinóculos com Visor Térmico (Peso: Leve | Uso: Ilimitado):</strong> Efeito: Permite enxergar a quilômetros de distância com clareza perfeita. Concede Vantagem em testes de Prontidão (Instinto) ou Pontaria (Agilidade) para encontrar alvos escondidos, através de neblina, fumaça ou na escuridão total (lendo o calor corporal).</li>
+                        <li><strong>Gerador de Escudo Pessoal (Peso: Leve | Uso: Requer Recarga):</strong> Efeito: Um pequeno dispositivo usado no cinto. Ao ser ativado (gastando 1 Ponto de Cansaço), cria um campo de força invisível ao redor do usuário que concede 2 Pontos de Vida Temporários contra disparos de blaster ou explosões (não protege contra ataques corpo a corpo lentos, como vibro-lâminas). Desliga após absorver o dano total.</li>
+                        <li><strong>Cilindro de Dados (Code Cylinder):</strong> Efeito: pen-drive de alta criptografia do Império ou da República. Essencial para espiões. Concede passe livre automático em portas de segurança de baixo e médio nível de uma facção específica.</li>
+                        <li><strong>Respirador A99 (Aquata Breather):</strong> Efeito: Um pequeno cilindro colocado na boca. Permite ao usuário respirar debaixo d'água ou em ambientes com gases tóxicos por até 2 horas.</li>
+                        <li><strong>Holocomunicador Pessoal:</strong> Efeito: Permite projetar hologramas e se comunicar em tempo real ou enviar mensagens criptografadas por longas distâncias galácticas (se houver rede de retransmissão no planeta).</li>
+                    </ul>
+
+                    <h4>Itens de auxilio (Sem Penalidade)</h4>
+                    <ul class="gear-list">
+                        <li><strong>Comlink Padrão:</strong> Efeito: Um pequeno comunicador portátil (de ouvido ou de pulso). Permite comunicação clara com aliados em alcance planetário ou com naves em órbita baixa. Essencial para separar o grupo sem perder contato tático.</li>
+                        <li><strong>Datapad:</strong> Efeito: Um tablet computadorizado pessoal. Concede Vantagem (+1D6 na rolagem de teste) em testes de Tecnologia ou Conhecimento para analisar mapas locais, traduzir idiomas alienígenas comuns ou baixar dados de painéis não criptografados.</li>
+                        <li><strong>Bastão Luminoso (Glowrod):</strong> Efeito: Uma lanterna cilíndrica de altíssima potência e bateria duradoura. Remove qualquer penalidade em rolagens de ataque ou percepção causada por escuridão total em um raio de 15 metros.</li>
+                        <li><strong>Adesivo de Bacta (Bacta Patch):</strong> Efeito: Um curativo prático impregnado com fluido curativo. Usar consome uma Ação Simples e estanca sangramentos, curando imediatamente 1 Ponto de Vida. Ideal para ferimentos rápidos durante uma fuga.</li>
+                        <li><strong>Rações de Sobrevivência:</strong> Efeito: Barras e cápsulas de nutrientes altamente compactadas (e de gosto duvidoso). Uma única ração alimenta um humanoide por um dia inteiro. Consumi-la durante um descanso curto recupera 1 Ponto de Cansaço.</li>
+                        <li><strong>Macrobinóculos:</strong> Efeito: Binóculos avançados equipados com sensores térmicos e visão noturna. Concede Vantagem absoluta em testes de Prontidão (Instinto) para localizar inimigos escondidos, snipers ou analisar terrenos a quilômetros de distância.</li>
+                        <li><strong>Cortador de Fusão (Fusion Cutter):</strong> Efeito: Um maçarico a laser portátil usado por mecânicos. Pode ser usado para derreter fechaduras pesadas, cortar grades de ventilação ou reparar naves. Concede +2 em testes de Tecnologia para invasões físicas. Desvantagem: Faz muito barulho e gera faíscas brilhantes, impossibilitando furtividade durante o uso.</li>
+                        <li><strong>Respirador A15 (Aquata Breather):</strong> Efeito: Um pequeno bocal que filtra oxigênio, muito usado por Jedi e Caçadores. Permite respirar debaixo d'água ou em atmosferas com fumaça e gases tóxicos por até 15minutos contínuas antes de esgotar o filtro.</li>
+                        <li><strong>Cilindro de Créditos (Credstick):</strong> Efeito: A "carteira" digital da galáxia. Necessário para armazenar seus créditos imperiais ou da república de forma segura e não rastreável. Pode ser codificado biometricamente para evitar roubos por Ladinagem.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="trajes" class="tab-content">
+                <header class="section-header">
+                    <h2>Trajes & Armaduras</h2>
+                    <p>Mantos sagrados, couros reforçados e blindagens pesadas do Império.</p>
+                </header>
+
+                <div class="text-block">
+                    <h3>Trajes</h3>
+                    <h4>Classe I</h4>
+                    <ul class="gear-list">
+                        <li><strong>Traje de Tecido (Armadura Leve):</strong> Efeito: Jaquetas de tecido leve. Concede +1 de Evasão sem penalidades de movimento.</li>
+                        <li><strong>Traje Aprimorado:</strong> Efeito: Roupas feitas em couro absorvendo mais impacto e ataques, concede +1 nos limiares de dano, sem qualquer Penalidade.</li>
+                        <li><strong>Traje Reforçado:</strong> Efeito: Roupas feitas com pequenas proteções me metal, aumentando a durabilidade do portador, Concede +1 Pontos de Vidas Máximos. Sem qualquer penalidade.</li>
+                    </ul>
+
+                    <h4>Classe II</h4>
+                    <ul class="gear-list">
+                        <li><strong>Vestes de Batalha Jedi (Armadura Média):</strong> Efeito: O icônico traje usado durante as Guerras Clônicas, combinando o manto tradicional com placas leves de plastóide no peito, antebraços e canelas. Concede +1 Pontos de Vida Máximos e +1 de Evasão, permitindo agilidade total em combate. Sem penalidades.</li>
+                        <li><strong>Manto do Consular (Armadura Leve):</strong> Efeito: Mantos tecidos com fios condutores microscópicos que ajudam a sintonizar a energia ao redor do usuário. Concede +1 de Evasão. Além disso, a profunda conexão que a veste proporciona reduz o custo do seu primeiro uso de habilidade de "A Força" (Esperança/Cansaço) no combate em 1 ponto. Sem penalidades.</li>
+                        <li><strong>Armadura da Guarda do Templo (Armadura Média):</strong> Efeito: Roupas cerimoniais espessas e máscaras com discretas inserções de malha de Phrik, projetadas para proteger os santuários sagrados. Concede +2 Pontos de Vida Máximos. Se o portador estiver usando a postura de defesa Soresu, ele recebe um bônus extra de +1 na Evasão contra ataques de blasters. Desvantagem: Impõe 1 em testes de Acrobacia devido à rigidez e peso das ombreiras e máscaras cerimoniais.</li>
+                    </ul>
+
+                    <h3>Armaduras</h3>
+                    <h4>Classe I</h4>
+                    <ul class="gear-list">
+                        <li><strong>Trama-Armadura (Armorweave):</strong> Efeito: Roupas feitas de fibras sintéticas altamente avançadas, capazes de dissipar calor. Concede +1 de Evasão e Resistência a ataques de dano por Fogo ou raspões de blaster (reduz o dano de energia sofrido em 2 pontos). Sem penalidades de movimento.</li>
+                        <li><strong>Traje Furtivo de Reflec (Shadowsuit):</strong> Efeito: Traje feito de um polímero raro que absorve luz e embaralha sensores. Não concede PV extra, mas o usuário ganha Vantagem absoluta em testes de Furtividade em ambientes escuros e se torna invisível para sensores térmicos. Sem penalidades.</li>
+                        <li><strong>Vestes de Couro de Besta Selvagem:</strong> Efeito: Roupas forjadas com couro tratado de grandes criaturas (como Rontos ou Banthas), proporcionando um isolamento natural. Concede +1 Pontos de Vida Máximos e Vantagem em testes de Sobrevivência contra condições climáticas extremas. Sem penalidades.</li>
+                    </ul>
+
+                    <h4>Classe II</h4>
+                    <ul class="gear-list">
+                        <li><strong>Malha de Cortosis (Cortosis Weave):</strong> Efeito: Armadura forjada com um minério quebradiço capaz de absorver a energia de feixes de plasma. Concede +2 Pontos de Vida Máximos. Se um ataque corpo a corpo com Sabre de Luz errar o portador, a lâmina inimiga entra em curto-circuito temporal (o inimigo gasta 1 Ação Bônus para religar). Sem penalidades.</li>
+                        <li><strong>Armadura de Liga de Phrik:</strong> Efeito: Armadura moldada a partir de um dos metais mais raros e surpreendentemente leves da galáxia. Concede +3 Pontos de Vida Máximos. Devido à natureza do metal, a armadura é imune a ser destruída/cortada por Sabres de Luz. Sem penalidades.</li>
+                        <li><strong>Escamas de Dragão Krayt:</strong> Efeito: Peitoral montado com as escamas brutas do predador ápice de Tatooine. Concede +3 Pontos de Vida Máximos e +1 de Evasão contra ataques físicos. Qualquer inimigo que tentar agarrar o portador sofre 1D4 de dano de corte devido às bordas afiadas. Sem penalidades.</li>
+                    </ul>
+
+                    <h4>Classe III</h4>
+                    <ul class="gear-list">
+                        <li><strong>Armadura de Plastóide (Ex: Stormtrooper / Clone):</strong> Efeito: Cobertura corporal média. Concede +2 Pontos de Vida Máximos. No entanto, impõe Desvantagem em testes de Furtividade devido ao barulho das placas de plástico.</li>
+                        <li><strong>Armadura de Beskar (Mandaloriana):</strong> Efeito: Um dos metais mais raros da galáxia. Concede +5 Pontos de Vida Máximos e torna o usuário imune a golpes críticos de armas cortantes e Sabres de Luz (o dano é recebido normalmente, mas a arma não corta o membro/armadura). Muito pesada, impõe -1 na Evasão.</li>
+                        <li><strong>Traje de Risco Químico e Radiação:</strong> Efeito: Traje de borracha vulcanizada e Aço-Duro com filtragem autônoma. Concede +2 Pontos de Vida Máximos. O portador é totalmente imune a dano de Ácido, Gás Venenoso, Radiação e Doenças, podendo sobreviver no vácuo. Desvantagem: O capacete limita os sentidos, impondo 1 em testes de Prontidão e Pontaria.</li>
+                    </ul>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
